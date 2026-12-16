@@ -1,4 +1,4 @@
-# Abduct Earth: UFO Idle
+# Fogport
 
 - Privacy policy: https://muzirushi1083-bit.github.io/fogport-privacy/
 - Support: https://muzirushi1083-bit.github.io/fogport-privacy/support.html
